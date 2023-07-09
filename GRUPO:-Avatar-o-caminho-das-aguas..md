@@ -1,4 +1,3 @@
-GRUPO: Avatar o caminho das aguas.
 
 Nosso grupo é focado em soluvionar o problema de despejo de águas contaminadas em sistemas hídricos, fazendo com que o ecossistema daquele local seja danificado e em alguns lugares o dano é muito grande e irreversivel. Sendo esse problema citado na  ODS(Objetivos de Desenvolvimetno Sustentavel) de número 6 que tem como foco agua potavel e saneamento, paragrafo 3 que diz como meta melhorar a qualidade da agua e reduzir a poluição, eliminando despejo e minimizando a liberação de produtos quimicos e materias perigosos.
 Para que possamos solucionar esse problema, tivemos que inicialmente pensar em uma maneira de sempre verificar a água que está sendo despejada, sendo assim pensamos em fazer a utilização de 3 sensores distintos, sendo eles:
